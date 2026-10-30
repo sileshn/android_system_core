@@ -590,7 +590,7 @@
           "Params":
           {
             "Controller": "cpuset",
-            "Path": "foreground"
+            "Path": "surfaceflinger"
           }
         }
       ]
@@ -603,7 +603,7 @@
           "Params":
           {
             "Controller": "cpuset",
-            "Path": "foreground"
+            "Path": "surfaceflinger"
           }
         }
       ]
