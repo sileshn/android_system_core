@@ -1185,7 +1185,6 @@ static void SetSafetyNetProps() {
         {"oplusboot.verifiedbootstate", "green"},
         {"ro.oem_unlock_supported", "0"},
         {"ro.crypto.state", "encrypted"},
-        {"ro.boot.flash.locked", "1"},
         {"ro.is_ever_orange", "0"},
         {"ro.secureboot.devicelock", "1"},
         {"ro.secureboot.lockstate", "locked"},
@@ -1314,9 +1313,9 @@ void PropertyLoadBootDefaults() {
     // checks pass. This needs to be done before parsing the kernel cmdline as
     // these properties are read-only and will be set to invalid values with
     // androidboot cmdline arguments.
-      if (!IsRecoveryMode()) {
+    if (!IsRecoveryMode()) {
         SetSafetyNetProps();
-      }
+    }
 
     // Restore the normal property override security after init extension is executed
     weaken_prop_override_security = false;
